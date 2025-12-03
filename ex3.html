@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-4">
+
+  <div class="max-w-5xl mx-auto bg-white shadow-md rounded-lg p-6">
+    <h1 class="text-3xl font-bold text-center mb-6">Our Menu</h1>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-8">
+      <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded hover:bg-blue-200">All</button>
+      <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded hover:bg-blue-200">Breakfast</button>
+      <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded hover:bg-blue-200">Lunch</button>
+      <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded hover:bg-blue-200">Shakes</button>
+      <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded hover:bg-blue-200">Dinner</button>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <div class="border rounded-lg overflow-hidden">
+        <img src="American Pancakes.jpg" class="w-full h-60 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-center mb-2">
+            <h2 class="text-lg font-semibold">Pancakes</h2>
+            <span class="text-blue-600 font-bold">$15.99</span>
+          </div>
+          <p class="text-gray-600 text-sm hidden sm:block">
+            Handmake pancakes, Give it a try!
+          </p>
+        </div>
+      </div>
+
+      <div class="border rounded-lg overflow-hidden">
+        <img src="download (22).jpg" class="w-full h-60 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-center mb-2">
+            <h2 class="text-lg font-semibold">Matcha</h2>
+            <span class="text-blue-600 font-bold">$5.99</span>
+          </div>
+          <p class="text-gray-600 text-sm hidden sm:block">
+            Wanna go grab match?
+          </p>
+        </div>
+      </div>
+
+      <div class="border rounded-lg overflow-hidden">
+        <img src="wq.jpg" class="w-full h-60 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-center mb-2">
+            <h2 class="text-lg font-semibold">Burger</h2>
+            <span class="text-blue-600 font-bold">$6.99</span>
+          </div>
+          <p class="text-gray-600 text-sm hidden sm:block">
+            Enjoy your meal before you can't anymore!
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

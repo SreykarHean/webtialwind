@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hamburger { display: none; }
+    .mobile-menu { display: none; }
+    .desktop-menu { display: flex; }
+
+    @media (max-width: 500px) {
+      .hamburger { display: block; }
+      .desktop-menu { display: none; }
+     
+      #menu-toggle:checked ~ .mobile-menu { display: block; }
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <nav class="bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4">
+
+      <div class="relative py-4">
+
+        <div class="flex items-center justify-between">
+          <div class="text-2xl font-bold">NAV-BAR</div>
+
+          <div class="desktop-menu gap-6">
+            <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+            <a href="#" class="text-gray-700 hover:text-blue-600">About</a>
+            <a href="#" class="text-gray-700 hover:text-blue-600">Projects</a>
+            <a href="#" class="text-gray-700 hover:text-blue-600">Contact</a>
+          </div>
+
+          <label for="menu-toggle" class="hamburger cursor-pointer p-2">
+            <div class="space-y-1">
+              <span class="block w-6 h-0.5 bg-gray-800"></span>
+              <span class="block w-6 h-0.5 bg-gray-800"></span>
+              <span class="block w-6 h-0.5 bg-gray-800"></span>
+            </div>
+          </label>
+        </div>
+        <input type="checkbox" id="menu-toggle" class="hidden">
+
+        <div class="mobile-menu border-t mt-3 pt-2">
+          <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Home</a>
+          <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">About</a>
+          <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Projects</a>
+          <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+</body>
+</html>
